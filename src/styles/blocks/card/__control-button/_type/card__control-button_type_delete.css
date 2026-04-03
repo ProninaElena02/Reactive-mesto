@@ -1,0 +1,9 @@
+.card__control-button_type_delete {
+    background-image: url('../../../../images/delete-icon.svg');
+    margin-left: auto;
+    position: absolute;      /* ← добавить */
+    top: 18px;               /* ← добавить */
+    right: 15px;             /* ← добавить */
+    margin-left: 0;          /* ← убрать auto */
+    z-index: 1;
+}
